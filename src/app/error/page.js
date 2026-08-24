@@ -18,7 +18,6 @@ export default function ErrorCustom() {
 						<HeaderSpace />
 						<HeroInner title={"Error 404"} text={"Error 404"} />
 						<ErrorPrimary />
-						<Cta />
 					</main>
 					<Footer5 />
 				</div>

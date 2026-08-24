@@ -1,4 +1,4 @@
-import Footer from "@/components/layout/footer/Footer";
+import Footer5 from "@/components/layout/footer/Footer5";
 import Header from "@/components/layout/header/Header";
 import ServiceDetailsMain from "@/components/layout/main/ServiceDetailsMain";
 import Cta from "@/components/sections/cta/Cta";
@@ -26,9 +26,8 @@ export default async function ServiceDetails({ params }) {
 					<main>
 						<HeaderSpace />
 						<ServiceDetailsMain currentItemId={parseInt(id)} />
-						<Cta />
 					</main>
-					<Footer />
+					<Footer5 />
 				</div>
 			</div>
 

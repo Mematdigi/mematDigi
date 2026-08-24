@@ -158,7 +158,7 @@ const Hero9 = () => {
 												<option value="PPC">PPC</option>
 												<option value="ORM">ORM</option>
 												<option value="Whatsaap Marketing">Whatsaap Marketing</option>
-												<option value="Contact Marketing">Contact Marketing</option>
+												<option value="Content Marketing">Content Marketing</option>
 												<option value="IT Consultation">IT Consultation</option>
 												<option value="other">Other</option>
 											</select>

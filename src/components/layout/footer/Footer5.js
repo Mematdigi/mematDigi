@@ -92,22 +92,22 @@ const Footer5 = () => {
 								<h5 className="title">Our Services</h5>
 								<ul>
 									<li>
-										<Link href="/services/web-development">Web Development</Link>
+										<Link href="/website-development-services">Web Development</Link>
 									</li>
 									<li>
-										<Link href="/services/mobile-app-development">Mobile App Development</Link>
+										<Link href="/video-optimization-services">Video Optimization</Link>
 									</li>
 									<li>
-										<Link href="/services/digital-marketing">Digital Marketing</Link>
+										<Link href="/digital-marketing-services">Digital Marketing</Link>
 									</li>
 									<li>
-										<Link href="/services/seo">SEO</Link>
+										<Link href="/seo-services">SEO</Link>
 									</li>
 									<li>
-										<Link href="/services/ppc">PPC</Link>
+										<Link href="/smo-services">SMO</Link>
 									</li>
 									<li>
-										<Link href="/services/it-consultation">IT Consultation</Link>
+										<Link href="/it-consulting-company">IT Consultation</Link>
 									</li>
 								</ul>
 							</div>

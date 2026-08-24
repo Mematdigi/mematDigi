@@ -12,12 +12,12 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import HeroSection from "../HeroSection";
 
 export const metadata = {
-  title: "Best Digital Marketing Services in India | Generate Leads & ROI",
-  description:
-    "Struggling to get leads? Memat Digi delivers digital marketing services in India focused on real results - SEO, PPC, social media & more. Get a free audit.",
-  alternates: {
-    canonical: "https://www.mematdigi.com/digital-marketing-services",
-  },
+    title: "Best Digital Marketing Services in India | Generate Leads & ROI",
+    description:
+        "Struggling to get leads? Memat Digi delivers digital marketing services in India focused on real results - SEO, PPC, social media & more. Get a free audit.",
+    alternates: {
+        canonical: "https://www.mematdigi.com/digital-marketing-services",
+    },
 };
 
 
@@ -186,7 +186,7 @@ const featuresData = {
 };
 
 const scalableHighlightData = {
-    eye:'BUSINESS CHALLENGES',
+    eye: 'BUSINESS CHALLENGES',
     title: "Digital Marketing Isn't Failing -",
     titleSpan: "The Strategy Is",
     paragraphs: [
@@ -247,7 +247,7 @@ const servicesData9 = {
 };
 
 const scalableHighlightData2 = {
-    eye:'WHY CHOOSE US',
+    eye: 'WHY CHOOSE US',
     title: "Empowering Business With ",
     titleSpan: "Digital Expertise",
     paragraphs: [
@@ -314,13 +314,19 @@ const contactData = {
         title: "Drop Us a",
         titleSpan: "Line.",
         selectOptions: [
-            { value: "0", optionName: "Choose an option" },
-            { value: "1", optionName: "Business Strategy" },
-            { value: "2", optionName: "Customer Experience" },
-            { value: "3", optionName: "Sustainability and ESG" },
-            { value: "4", optionName: "Training and Development" },
-            { value: "5", optionName: "IT Support & Maintenance" },
-            { value: "6", optionName: "Marketing Strategy" },
+            { value: "0", optionName: "Business Type *" },
+            { value: "1", optionName: "Web Development" },
+            { value: "2", optionName: "Mobile App Development" },
+            { value: "3", optionName: "Digital Marketing" },
+            { value: "4", optionName: "SEO" },
+            { value: "5", optionName: "Social Media Marketing" },
+            { value: "6", optionName: "E-Mail Marketing" },
+            { value: "7", optionName: "PPC" },
+            { value: "8", optionName: "ORM" },
+            { value: "9", optionName: "Whatsaap Marketing" },
+            { value: "10", optionName: "Content Marketing" },
+            { value: "11", optionName: "IT Consultation" },
+            { value: "12", optionName: "Other" }
         ],
     },
 };
@@ -560,7 +566,7 @@ const ScalableHighlightSection = ({ data }) => {
                                 <i className={data.subIcon}></i>
                                 {data.eye}
                             </span>
-                            <h2 className="main-title mt-4" style={{fontSize:'40px'}}>
+                            <h2 className="main-title mt-4" style={{ fontSize: '40px' }}>
                                 {data.title} <span>{data.titleSpan}</span>
                             </h2>
                         </div>
@@ -779,9 +785,9 @@ const ContactSection = () => {
                                 <h2 className="sec-title title-anim">{contactData.left.title}</h2>
                                 <p>{contactData.left.desc}</p>
                             </div>
-                                    <div className="submit-btn">
-                                        <ButtonPrimary text={"Send Message"} url={'/services'}/>
-                                    </div>
+                            <div className="submit-btn">
+                                <ButtonPrimary text={"Send Message"} url={'/services'} />
+                            </div>
                         </div>
 
                         <div className="global-map wow fadeInUp" data-wow-delay=".3s">

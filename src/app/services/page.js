@@ -1,4 +1,4 @@
-import Footer from "@/components/layout/footer/Footer";
+import Footer5 from "@/components/layout/footer/Footer5";
 import Header from "@/components/layout/header/Header";
 import Brands1 from "@/components/sections/brands/Brands1";
 import Contact2 from "@/components/sections/contacts/Contact2";
@@ -34,9 +34,8 @@ export default function Services() {
 						<Contact2 />
 						<PricingPlan type={3} />
 						<Brands1 type={2} />
-						<Cta />
 					</main>
-					<Footer />
+					<Footer5 />
 				</div>
 			</div>
 

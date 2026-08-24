@@ -18,7 +18,6 @@ export default function PricingPlan() {
 						<HeaderSpace />
 						<HeroInner title={"Pricing Plan"} text={"Pricing Plan"} />
 						<PricingPlan1 type={2} />
-						<Cta />
 					</main>
 					<Footer />
 				</div>

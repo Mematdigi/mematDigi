@@ -89,7 +89,7 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 						<div className="social-links style-3">
 							<ul>
 								<li>
-									<a href="https://www.facebook.com/mematdigi" target="_blank">
+									<a href="https://www.facebook.com/officialmematdigi" target="_blank">
 										<i className="fa-brands fa-facebook-f"></i>
 									</a>
 								</li>

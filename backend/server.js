@@ -20,7 +20,18 @@ const app = express();
 
 // Middleware
 app.use(cors({
-  origin: process.env.FRONTEND_URL || "http://localhost:3000",
+  origin: [
+    process.env.FRONTEND_URL,
+    "https://www.mematdigi.com/",
+    "http://168.144.117.118:3000/",
+    "http://168.144.117.118:3000",
+    "http://localhost:3000",
+    "http://localhost:3001",
+    "http://localhost:3002",
+    "http://127.0.0.1:3000",
+    "http://127.0.0.1:3001",
+    "http://127.0.0.1:3002"
+  ],
   credentials: true,
 }));
 app.use(express.json());
@@ -30,21 +41,23 @@ app.use(express.urlencoded({ extended: true }));
 app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
 // Routes
-app.use("/api/auth", authRoutes);
-app.use("/api/services", serviceRoutes);
-app.use("/api/upload", uploadRoutes);
-app.use("/api/settings", settingsRoutes);
-app.use("/api/blogs", blogRoutes);
-app.use("/api/blog-categories", blogCategoryRoutes);
-app.use("/api/blog-authors", blogAuthorRoutes);
-app.use("/api/comments", blogCommentRoutes);
-app.use("/api/enquiries", enquiryRoutes);
-app.use("/api/media", mediaRoutes);
+app.use("/memat/api/auth", authRoutes);
+app.use("/memat/api/services", serviceRoutes);
+app.use("/memat/api/upload", uploadRoutes);
+app.use("/memat/api/settings", settingsRoutes);
+app.use("/memat/api/blogs", blogRoutes);
+app.use("/memat/api/blog-categories", blogCategoryRoutes);
+app.use("/memat/api/blog-authors", blogAuthorRoutes);
+app.use("/memat/api/comments", blogCommentRoutes);
+app.use("/memat/api/enquiries", enquiryRoutes);
+app.use("/memat/api/media", mediaRoutes);
 
 // Health check
 app.get("/api/health", (req, res) => {
   res.json({ status: "OK", message: "Memat Backend Running" });
 });
+
+app.get('/memat', (req, res) => { res.send('Welcome to Memat Backend API'); });
 
 // Error handler (must be last)
 app.use(errorHandler);

@@ -18,7 +18,6 @@ export default function Login() {
 						<HeaderSpace />
 						<HeroInner title={"Login"} text={"Login"} />
 						<LoginPrimary />
-						<Cta />
 					</main>
 					<Footer />
 				</div>

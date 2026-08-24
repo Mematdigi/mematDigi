@@ -21,7 +21,6 @@ export default function TermsAndConditions() {
 							text={"Terms and Conditions"}
 						/>
 						<TermsAndConditionsPrimary />
-						<Cta />
 					</main>
 					<Footer />
 				</div>

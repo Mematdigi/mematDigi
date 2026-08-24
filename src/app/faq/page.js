@@ -20,7 +20,6 @@ export default function Faq() {
 						<HeroInner title={"Faq"} text={"Faq"} />
 						<Faq2 type={4} />
 						<Faq3 />
-						<Cta />
 					</main>
 					<Footer />
 				</div>

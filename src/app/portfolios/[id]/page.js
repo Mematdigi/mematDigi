@@ -26,7 +26,6 @@ export default async function PortfolioDetails({ params }) {
 					<main>
 						<HeaderSpace />
 						<PortfolioDetailsMain currentItemId={parseInt(id)} />
-						<Cta />
 					</main>
 					<Footer />
 				</div>
